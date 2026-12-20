@@ -442,16 +442,15 @@ button {
 }
 
 .hero-title {
-  font-size: clamp(2.1rem, 7.6vw, 5.8rem);
+  font-size: clamp(3.3rem, 11vw, 7.6rem);
   font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1.02;
+  letter-spacing: -0.05em;
+  line-height: 0.98;
   color: hsl(var(--foreground));
-  text-transform: uppercase;
 }
 
 .hero-title span {
-  display: inline;
+  display: block;
   color: hsl(var(--foreground) / 0.6);
 }
 
@@ -493,9 +492,9 @@ button {
   color: hsl(var(--foreground) / 0.5);
   letter-spacing: 0.06em;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
 }
 
 .hero-subnote a {

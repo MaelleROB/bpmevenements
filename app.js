@@ -452,7 +452,10 @@ function renderHome() {
 
       <div class="hero-center fade-up">
         <div class="hero-rule" aria-hidden="true"></div>
-        <h1 class="hero-title">BPM<span>EVENEMENTS</span></h1>
+        <h1 class="hero-title">
+          BPM
+          <span>Événements</span>
+        </h1>
         <div class="waveform" aria-hidden="true">${buildWaveformBars()}</div>
         <p class="hero-tagline">Mariages · Anniversaires · Événements privés</p>
         <p class="hero-subnote">
