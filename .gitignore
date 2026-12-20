@@ -1,0 +1,15 @@
+# Médias bruts téléchargés depuis WordPress (conservés localement uniquement)
+# Les versions web optimisées se trouvent dans /assets/images/
+/*.mov
+/*.mp4
+/*.jpg
+/*.jpeg
+/*.png
+/*.avif
+/*.webp
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
