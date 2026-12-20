@@ -1,5 +1,5 @@
-/* BPM Événements — SPA inspirée du template Velvet Dark (Lovable)
- * Événements privés & professionnels uniquement : mariages, anniversaires, cocktails, séminaires.
+/* bpmevenements : SPA inspirée du template Velvet Dark (Lovable)
+ * Événements privés : mariages, anniversaires, cocktails, vins d'honneur.
  */
 
 const CONTACT_EMAIL = "contact@bpmevenements.com";
@@ -11,7 +11,7 @@ const PRESTATIONS = [
     title: "Mariages",
     short: "De la cérémonie laïque au dernier morceau sur la piste, une ambiance pensée à votre image.",
     description:
-      "Chaque mariage mérite une bande-son qui vous ressemble, sans cliché ni surcharge. BPM Événements accompagne l'ensemble de votre journée : sonorisation discrète de la cérémonie laïque, fond musical élégant pour le vin d'honneur, gestion fluide des discours et montée en énergie jusqu'au bout de la nuit.",
+      "Chaque mariage mérite une bande-son qui vous ressemble, sans cliché ni surcharge. bpmevenements accompagne l'ensemble de votre journée : sonorisation discrète de la cérémonie laïque, fond musical élégant pour le vin d'honneur, gestion fluide des discours et montée en énergie jusqu'au bout de la nuit.",
     image: "assets/images/mariage-chateau.avif",
     gallery: [
       "assets/images/ceremonie-arche.avif",
@@ -55,7 +55,7 @@ const PRESTATIONS = [
     title: "Cocktails & Vin d'honneur",
     short: "Un habillage sonore raffiné en terrasse, dans un jardin ou au bord d'une piscine.",
     description:
-      "Le cocktail donne le ton de votre événement. Grâce à une régie compacte et élégante, BPM Événements s'installe en intérieur comme en extérieur pour diffuser une ambiance nu-disco, deep chill, funk ou bossa nova au juste volume, afin de laisser vos invités échanger confortablement.",
+      "Le cocktail donne le ton de votre événement. Grâce à une régie compacte et élégante, bpmevenements s'installe en intérieur comme en extérieur pour diffuser une ambiance nu-disco, deep chill, funk ou bossa nova au juste volume, afin de laisser vos invités échanger confortablement.",
     image: "assets/images/cocktail-terrasse.jpg",
     gallery: [
       "assets/images/cocktail-jardin.avif",
@@ -66,33 +66,10 @@ const PRESTATIONS = [
     points: [
       { title: "Installation autonome", sub: "Idéal dans un parc, sur une terrasse ou un domaine viticole" },
       { title: "Volume maîtrisé", sub: "Une présence musicale agréable qui préserve les conversations" },
-      { title: "Option Live Saxo", sub: "Collaboration possible avec un saxophoniste en direct" },
+      { title: "Ambiance sur mesure", sub: "Sélection adaptée à l'heure et à l'esprit de votre réception" },
       { title: "Micro sans fil", sub: "Prise de parole claire pour les discours et remerciements" },
     ],
     formuleSlug: "ceremonie-cocktail",
-  },
-  {
-    slug: "entreprise",
-    tag: "Professionnel · B2B",
-    title: "Événements d'entreprise",
-    short: "Séminaires, inaugurations et soirées annuelles avec une régie technique irréprochable.",
-    description:
-      "Pour vos lancements de produit, conventions, séminaires ou dîners de fin d'année, BPM Événements assure une prestation sobre, ponctuelle et fiable : diffusion audio, micros HF pour les interventions, mise en lumière aux couleurs de votre marque et ambiance musicale adaptée à votre public.",
-    image: "assets/images/regie-scene.jpg",
-    objectPos: "center 82%",
-    gallery: [
-      "assets/images/platine-opus.jpg",
-      "assets/images/cocktail-terrasse.jpg",
-      "assets/images/cocktail-jardin.avif",
-      "assets/images/soiree-pierre.jpg",
-    ],
-    points: [
-      { title: "Sonorisation conférences", sub: "Enceintes colonne discrètes et micros HF fiables" },
-      { title: "Éclairage scénique", sub: "Totems noirs habillés et mise en valeur du lieu" },
-      { title: "Timing rigoureux", sub: "Repérage préalable, installation anticipée et devis clair" },
-      { title: "Ambiance afterwork", sub: "De la musique de fond élégante au moment festif" },
-    ],
-    formuleSlug: "regie-technique",
   },
 ];
 
@@ -120,12 +97,12 @@ const FORMULES = [
     price: "Sur devis",
     short: "Accompagnement complet du cocktail jusqu'au bout de la nuit avec son et lumières.",
     description:
-      "La formule pensée pour les mariés qui souhaitent profiter pleinement sans se soucier de la technique ni du rythme. Du premier verre jusqu'à la fin de soirée, BPM Événements coordonne chaque temps fort avec vos prestataires.",
+      "La formule pensée pour les mariés qui souhaitent profiter pleinement sans se soucier de la technique ni du rythme. Du premier verre jusqu'à la fin de soirée, bpmevenements coordonne chaque temps fort avec vos prestataires.",
     image: "assets/images/soiree-ambre.jpg",
     includes: [
       { title: "Préparation sur mesure", sub: "Échanges illimités, fiche déroulement et blacklist" },
       { title: "Cocktail + dîner + soirée dansante", sub: "Transition fluide entre chaque moment de la réception" },
-      { title: "Système son professionnel", sub: "Son chaleureux et équilibré jusqu'à 200+ invités" },
+      { title: "Système son professionnel", sub: "Son chaleureux et équilibré selon la taille de la salle" },
       { title: "Éclairage d'ambiance & piste", sub: "Totems discrets, projecteurs LED et ambiance feutrée" },
     ],
   },
@@ -140,57 +117,9 @@ const FORMULES = [
     image: "assets/images/soiree-pierre.jpg",
     includes: [
       { title: "Sélection musicale collaborative", sub: "Vos coups de cœur intégrés avec soin" },
-      { title: "Régie DJ Pioneer complète", sub: "Matériel de secours prévu à chaque prestation" },
-      { title: "Éclairage de piste élégant", sub: "Rendu chaleureux sans effet boîte de nuit agressif" },
+      { title: "Régie DJ complète", sub: "Installation sobre, fiable et adaptée au lieu" },
+      { title: "Éclairage de piste élégant", sub: "Rendu chaleureux et respectueux de votre décor" },
       { title: "Micro HF à disposition", sub: "Pour les discours, jeux ou animations familiales" },
-    ],
-  },
-  {
-    slug: "duo-saxophoniste",
-    category: "Option Live",
-    title: "Duo DJ & Saxophoniste",
-    price: "En option",
-    short: "La rencontre d'un DJ set et d'un musicien live pour un cocktail inoubliable.",
-    description:
-      "Apportez une touche chaleureuse et organique à votre vin d'honneur, votre cocktail dînatoire ou le lancement de la soirée dansante. Le saxophoniste improvise en direct au milieu des invités, en parfaite complicité avec la régie.",
-    image: "assets/images/duo-saxo.jpg",
-    includes: [
-      { title: "Set live au saxophone", sub: "Passages acoustiques et amplifiés pendant le cocktail" },
-      { title: "Répertoire lounge, soul & house douce", sub: "Adapté au rythme et à l'énergie du public" },
-      { title: "Déambulation possible", sub: "Une proximité naturelle avec vos invités" },
-      { title: "Coordination technique incluse", sub: "Balance et sonorisation gérées intégralement" },
-    ],
-  },
-  {
-    slug: "regie-technique",
-    category: "Technique",
-    title: "Régie Son & Lumière",
-    price: "Sur devis",
-    short: "Matériel professionnel fiable et sobre pour vos événements privés ou d'entreprise.",
-    description:
-      "BPM Événements met en œuvre un équipement soigneusement entretenu : régies Pioneer DJ de dernière génération, systèmes son colonne discrets, totems habillés et câblage invisible pour une finition visuelle irréprochable.",
-    image: "assets/images/platine-opus.jpg",
-    includes: [
-      { title: "Contrôleurs Pioneer DJ", sub: "Opus-Quad & XDJ-RX3 pour une fiabilité totale" },
-      { title: "Diffusion acoustique soignée", sub: "Calibration selon la taille et l'acoustique du lieu" },
-      { title: "Habillage cabine noir", sub: "Esthétique sobre qui s'efface au profit de votre décor" },
-      { title: "Doublage sécurité", sub: "Système de secours embarqué à chaque événement" },
-    ],
-  },
-  {
-    slug: "mise-en-lumiere",
-    category: "Lumière",
-    title: "Mise en lumière architecturale",
-    price: "En option",
-    short: "Sublimez les murs en pierre, poutres et jardins avec des projecteurs sur batterie.",
-    description:
-      "La lumière transforme instantanément une salle de réception. Grâce à des projecteurs LED sans fil, nous habillons les pierres, façades, arbres ou charpentes dans la teinte exacte de votre décoration pour créer une atmosphère feutrée.",
-    image: "assets/images/piste-danse.jpg",
-    includes: [
-      { title: "Projecteurs LED sur batterie", sub: "Aucun câble au sol pour une esthétique parfaite" },
-      { title: "Teintes personnalisées", sub: "Blanc chaud, ambre, champagne ou couleur de thème" },
-      { title: "Intérieur & extérieur", sub: "Mise en valeur des façades, arches et arbres" },
-      { title: "Évolution au fil de la soirée", sub: "Atmosphère douce au dîner, rythmée pour la danse" },
     ],
   },
 ];
@@ -216,8 +145,8 @@ const GALERIE = [
     slug: "duo-dj-saxophone",
     category: "Live",
     location: "Vin d'honneur · Noir & Blanc",
-    title: "Duo DJ & saxophoniste en direct",
-    description: "Une collaboration musicale live pour donner du relief et de la chaleur à votre apéritif.",
+    title: "Instants live en cocktail",
+    description: "Une collaboration musicale pour donner du relief et de la chaleur à votre apéritif.",
     image: "assets/images/duo-saxo.jpg",
     objectPos: "center 12%",
   },
@@ -263,22 +192,13 @@ const GALERIE = [
     image: "assets/images/soiree-pierre.jpg",
   },
   {
-    slug: "regie-pioneer-opus",
+    slug: "regie-sobre-integree",
     category: "Matériel",
-    location: "Régie technique",
-    title: "Cabinage sobre & Pioneer Opus-Quad",
+    location: "Installation",
+    title: "Régie sobre et intégrée",
     description: "Un poste de mixage esthétique et fiable, conçu pour s'intégrer aux plus beaux lieux.",
     image: "assets/images/platine-opus.jpg",
   },
-];
-
-const AGENDA = [
-  { day: "MAI", month: "2027", region: "Gironde & Bordeaux", title: "Saison Printemps — Mariages & Cocktails", venue: "Événements privés · 1 à 2 dates encore ouvertes", status: "limited" },
-  { day: "JUIN", month: "2027", region: "Nouvelle-Aquitaine", title: "Début d'été — Mariages en domaine", venue: "Châteaux, granges & extérieurs", status: "booked" },
-  { day: "JUIL", month: "2027", region: "Gironde · Bassin d'Arcachon", title: "Plein été — Mariages & Anniversaires", venue: "Dernier créneau sur demande", status: "limited" },
-  { day: "AOÛT", month: "2027", region: "Gironde & départements voisins", title: "Août — Soirées estivales & réceptions", venue: "Dates encore disponibles selon le week-end", status: "available" },
-  { day: "SEPT", month: "2027", region: "Nouvelle-Aquitaine", title: "Arrière-saison — Mariages & Séminaires", venue: "Période idéale pour les cocktails en plein air", status: "available" },
-  { day: "OCT+", month: "2027", region: "Gironde & Bordeaux", title: "Automne / Hiver — Anniversaires & Entreprises", venue: "Réservations ouvertes pour fêtes privées et dîners", status: "available" },
 ];
 
 const appEl = document.getElementById("app");
@@ -354,8 +274,8 @@ function checkIcon() {
 function renderSubpageFooter() {
   return `
     <footer class="subpage-foot">
-      <span>BPM Événements · DJ indépendant — Ambarès-et-Lagrave (Gironde &amp; Nouvelle-Aquitaine)</span>
-      <span>Mariages, anniversaires, cocktails &amp; événements privés</span>
+      <span>bpmevenements · DJ indépendant à Ambarès-et-Lagrave (Gironde &amp; Nouvelle-Aquitaine)</span>
+      <span>Mariages, anniversaires, cocktails &amp; soirées privées</span>
     </footer>
   `;
 }
@@ -380,7 +300,7 @@ function renderHome() {
         </h1>
         <div class="waveform" aria-hidden="true">${buildWaveformBars()}</div>
         <p class="hero-tagline">Mariages · Anniversaires · Événements privés</p>
-        <p class="hero-subnote">DJ indépendant, son &amp; lumière — Bordeaux &amp; Nouvelle-Aquitaine</p>
+        <p class="hero-subnote">DJ indépendant, son &amp; lumière à Bordeaux &amp; Nouvelle-Aquitaine</p>
       </div>
 
       <div class="showcase-strip fade-up" style="--delay: 140ms;">
@@ -403,9 +323,9 @@ function renderHome() {
             <img src="assets/images/soiree-ambre.jpg" alt="Régie DJ éclairée en ambre pendant une soirée" />
           </div>
           <div class="showcase-body">
-            <span class="showcase-eyebrow">À la carte</span>
-            <span class="showcase-title">Packs &amp; options</span>
-            <span class="showcase-subtitle">Son, lumière &amp; live saxo</span>
+            <span class="showcase-eyebrow">Sur devis</span>
+            <span class="showcase-title">Nos formules</span>
+            <span class="showcase-subtitle">Mariages, cocktails &amp; fêtes</span>
           </div>
           <span class="showcase-chevron">${chevronRightIcon()}</span>
         </a>
@@ -413,7 +333,7 @@ function renderHome() {
         <a href="#/galerie" class="showcase-card accent-amber">
           <span class="vertical-label">Galerie</span>
           <div class="showcase-thumb">
-            <img src="assets/images/duo-saxo.jpg" alt="DJ et saxophoniste en direct en noir et blanc" />
+            <img src="assets/images/duo-saxo.jpg" alt="Ambiance cocktail en noir et blanc" style="object-position:center 15%;" />
           </div>
           <div class="showcase-body">
             <span class="showcase-eyebrow">En images</span>
@@ -445,11 +365,11 @@ function renderPrestations() {
     <section class="page-container">
       <div class="page-inner">
         <div class="page-header fade-up">
-          <span class="label-caps">Événements privés &amp; professionnels</span>
+          <span class="label-caps">Événements privés</span>
           <h1 class="page-title">Prestations</h1>
           <p class="page-lead">
-            Une approche élégante, conviviale et sans effet boîte de nuit. Chaque prestation est pensée
-            autour de votre lieu, de vos invités et de votre sélection musicale.
+            Une approche élégante et conviviale. Chaque prestation est pensée autour de votre lieu,
+            de vos invités et de votre sélection musicale.
           </p>
         </div>
         <div class="content-grid">${cards}</div>
@@ -480,7 +400,7 @@ function renderPrestationDetail(slug) {
   const stripHtml = item.gallery
     .map(
       (img) =>
-        `<img src="${img}" alt="${item.title}" data-lightbox="${img}" data-caption="${item.title} — BPM Événements" />`
+        `<img src="${img}" alt="${item.title}" data-lightbox="${img}" data-caption="${item.title} · bpmevenements" />`
     )
     .join("");
 
@@ -539,11 +459,11 @@ function renderFormules() {
     <section class="page-container">
       <div class="page-inner">
         <div class="page-header fade-up">
-          <span class="label-caps">Packs &amp; options à la carte</span>
+          <span class="label-caps">Packs &amp; accompagnement</span>
           <h1 class="page-title">Formules</h1>
           <p class="page-lead">
-            Chaque événement ayant ses propres besoins (nombre d'invités, durée, extérieur, options live),
-            les tarifs sont établis sur devis personnalisé sous 24 à 48h.
+            Chaque réception est unique. Les tarifs s'adaptent à votre lieu, au nombre d'invités et au
+            déroulé de la journée : un devis personnalisé vous est établi sur demande.
           </p>
         </div>
         <div class="content-grid">${cards}</div>
@@ -589,7 +509,7 @@ function renderFormuleDetail(slug) {
             </div>
             <div class="detail-actions">
               <a href="#/infos?formule=${item.slug}" class="btn-primary">Demander cette formule ${arrowUpRightIcon()}</a>
-              <a href="#/disponibilites" class="btn-ghost">Voir les disponibilités</a>
+              <a href="#/galerie" class="btn-ghost">Voir la galerie</a>
             </div>
           </div>
 
@@ -652,7 +572,7 @@ function renderGalerieDetail(slug) {
       <div class="page-inner-narrow fade-up">
         <a href="#/galerie" class="back-link">${arrowLeftIcon()} Retour à la galerie</a>
         <div class="detail-cover video">
-          <img src="${item.image}" alt="${item.title}" style="${item.objectPos ? `object-position:${item.objectPos};` : ""}" data-lightbox="${item.image}" data-caption="${item.title} — ${item.location}" />
+          <img src="${item.image}" alt="${item.title}" style="${item.objectPos ? `object-position:${item.objectPos};` : ""}" data-lightbox="${item.image}" data-caption="${item.title} (${item.location})" />
         </div>
         <div style="margin-top:1.75rem; display:flex; flex-direction:column; gap:0.75rem;">
           <span class="label-caps">${item.category} · ${item.location}</span>
@@ -663,55 +583,6 @@ function renderGalerieDetail(slug) {
           <a href="#/galerie/${prev.slug}" class="btn-ghost">${arrowLeftIcon()} Photo précédente</a>
           <a href="#/galerie/${next.slug}" class="btn-ghost">Photo suivante ${chevronRightIcon()}</a>
         </div>
-        ${renderSubpageFooter()}
-      </div>
-    </section>
-  `;
-}
-
-function renderDisponibilites() {
-  const rows = AGENDA.map((slot, i) => {
-    const isBooked = slot.status === "booked";
-    const action =
-      slot.status === "booked"
-        ? `<span class="status-pill status-booked">Complet</span>`
-        : slot.status === "limited"
-        ? `<a href="#/infos" class="status-pill status-limited" style="text-decoration:none;">Dernières dates ${arrowUpRightIcon()}</a>`
-        : `<a href="#/infos" class="btn-primary">Vérifier ${arrowUpRightIcon()}</a>`;
-
-    return `
-      <div class="glass-card-hover agenda-row fade-up ${isBooked ? "is-booked" : ""}" style="--delay:${i * 65}ms;">
-        <div class="agenda-left">
-          <div class="agenda-date">
-            <span class="agenda-day">${slot.day}</span>
-            <span class="agenda-month">${slot.month}</span>
-          </div>
-          <div class="agenda-info">
-            <span class="label-caps">${slot.region}</span>
-            <span class="agenda-title">${slot.title}</span>
-            <span class="agenda-venue">${slot.venue}</span>
-          </div>
-        </div>
-        <div>${action}</div>
-      </div>
-    `;
-  }).join("");
-
-  return `
-    <section class="page-container">
-      <div class="page-inner-narrow">
-        <div class="page-header fade-up">
-          <span class="label-caps">Saison 2027 · Planning indicatif</span>
-          <h1 class="page-title">Disponibilités</h1>
-          <p class="page-lead">
-            Pour garantir un accompagnement réellement personnalisé, BPM Événements limite le nombre
-            d'événements par mois. Indiquez votre date pour confirmer immédiatement sa disponibilité.
-          </p>
-        </div>
-        <div class="agenda-list">${rows}</div>
-        <p class="agenda-disclaimer">
-          Note : ce planning est indicatif et à mettre à jour selon les réservations confirmées.
-        </p>
         ${renderSubpageFooter()}
       </div>
     </section>
@@ -736,10 +607,9 @@ function renderInfos(params) {
             </div>
 
             <p class="info-text">
-              Basé à Ambarès-et-Lagrave près de Bordeaux, <strong>BPM Événements</strong> conçoit la
+              Basé à Ambarès-et-Lagrave près de Bordeaux, <strong>bpmevenements</strong> conçoit la
               sonorisation, la mise en lumière et l'animation musicale de vos mariages, anniversaires,
-              cocktails et événements d'entreprise — exclusivement sur mesure, et sans prestation en boîte
-              de nuit.
+              cocktails et soirées privées, entièrement sur mesure.
             </p>
             <p class="info-text">
               À l'écoute de vos envies avant le jour J et attentif au rythme de vos invités le soir même,
@@ -755,15 +625,7 @@ function renderInfos(params) {
                 </div>
                 <div class="pillar-item">
                   <span class="pillar-name">Son &amp; lumière soignés</span>
-                  <span class="pillar-role">Matériel Pioneer pro &amp; discret</span>
-                </div>
-                <div class="pillar-item">
-                  <span class="pillar-name">Zéro boîte de nuit</span>
-                  <span class="pillar-role">Mariages, fêtes &amp; corporate</span>
-                </div>
-                <div class="pillar-item">
-                  <span class="pillar-name">Sérénité totale</span>
-                  <span class="pillar-role">Matériel de secours embarqué</span>
+                  <span class="pillar-role">Matériel professionnel &amp; discret</span>
                 </div>
               </div>
             </div>
@@ -771,7 +633,6 @@ function renderInfos(params) {
             <div class="glass-card contact-card">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap;">
                 <span class="label-caps">Demande de devis</span>
-                <span class="detail-row-sub">Réponse sous 24 à 48h</span>
               </div>
 
               <form class="contact-form" id="contact-form">
@@ -807,7 +668,7 @@ function renderInfos(params) {
 
                 <div class="field">
                   <label for="f-msg">Parlez-nous de votre événement</label>
-                  <textarea id="f-msg" name="message" placeholder="Nombre d'invités, ambiance recherchée, cérémonie laïque, options..."></textarea>
+                  <textarea id="f-msg" name="message" placeholder="Nombre d'invités, ambiance recherchée, cérémonie laïque..."></textarea>
                 </div>
 
                 <div class="detail-actions" style="margin-top:0.35rem;">
@@ -820,7 +681,7 @@ function renderInfos(params) {
 
           <div class="info-portrait fade-up" style="--delay:130ms;">
             <img src="assets/images/cocktail-chateau.jpg" alt="Régie DJ en extérieur devant un domaine en pierre et une piscine" />
-            <div class="info-caption">Cocktail en plein air — Régie Pioneer XDJ-RX3 devant un domaine en pierre (Gironde).</div>
+            <div class="info-caption">Cocktail en plein air devant un domaine en pierre (Gironde).</div>
           </div>
         </div>
         ${renderSubpageFooter()}
@@ -857,19 +718,19 @@ function bindDynamicHandlers() {
   if (form) {
     const buildSummary = () => {
       const fd = new FormData(form);
-      const name = fd.get("name") || "—";
-      const email = fd.get("email") || "—";
+      const name = fd.get("name") || "Inconnu";
+      const email = fd.get("email") || "Non renseigné";
       const date = fd.get("date") || "À préciser";
       const place = fd.get("place") || "À préciser";
-      const formule = fd.get("formule") || "—";
-      const msg = fd.get("message") || "—";
-      return `Demande de devis — BPM Événements\nNom : ${name}\nEmail : ${email}\nDate : ${date}\nLieu : ${place}\nFormule : ${formule}\n\nMessage :\n${msg}`;
+      const formule = fd.get("formule") || "Non précisée";
+      const msg = fd.get("message") || "Aucun détail supplémentaire";
+      return `Demande de devis (bpmevenements)\nNom : ${name}\nEmail : ${email}\nDate : ${date}\nLieu : ${place}\nFormule : ${formule}\n\nMessage :\n${msg}`;
     };
 
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const summary = buildSummary();
-      const subject = encodeURIComponent(`Devis BPM Événements — ${new FormData(form).get("formule")}`);
+      const subject = encodeURIComponent(`Devis bpmevenements : ${new FormData(form).get("formule")}`);
       const body = encodeURIComponent(summary);
       window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
       showToast("Ouverture de votre messagerie...");
@@ -909,10 +770,6 @@ function render() {
     case "galerie":
       activeKey = "galerie";
       html = slug ? renderGalerieDetail(slug) : renderGalerie();
-      break;
-    case "disponibilites":
-      activeKey = "disponibilites";
-      html = renderDisponibilites();
       break;
     case "infos":
       activeKey = "infos";

@@ -239,11 +239,11 @@ button {
 }
 
 .brand-mark {
-  font-size: 1.25rem;
+  font-size: 1.05rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.08em;
   color: hsl(var(--foreground));
+  white-space: nowrap;
 }
 
 .desktop-nav {
